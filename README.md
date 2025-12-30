@@ -1,2 +1,3 @@
-# Pj-Presentation-Materials
-Private repo for storing presentations I've given
+# Example Repo for Collaborative Activity
+
+Hooray for Learning! 
